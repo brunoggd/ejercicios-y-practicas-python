@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de configuración sensibles
+.env
+.env.*
+
+# Editores
+.idea/
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.log
+
+# Carpetas excluidas del repositorio
+/Demo Importaciones Básicas/
+/In The Abyss/
+/Proyecto Visual Studio Core/
