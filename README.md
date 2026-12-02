@@ -55,3 +55,5 @@ Este repositorio reúne parte de mis primeros pasos en programación y permite o
 **Bruno González**
 
 Estudiante de la Tecnicatura Universitaria en Programación.
+
+[GitHub](https://github.com/brunoggd)
